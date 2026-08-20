@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ksyusha — English with Altana</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Nunito', sans-serif;
+    background: #F0F7FF;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem 1rem 3rem;
+    color: #3a3a3a;
+  }
+
+  header {
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+
+  .brand {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    color: #5a7ab0;
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+  }
+
+  h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    color: #4a7ad9;
+    line-height: 1.1;
+  }
+
+  h1 .emoji {
+    display: inline-block;
+    animation: wave 2.5s infinite;
+    transform-origin: 70% 80%;
+  }
+
+  @keyframes wave {
+    0%, 100% { transform: rotate(0deg); }
+    20% { transform: rotate(14deg); }
+    40% { transform: rotate(-8deg); }
+    60% { transform: rotate(10deg); }
+    80% { transform: rotate(-4deg); }
+  }
+
+  .subtitle {
+    font-size: 15px;
+    color: #607090;
+    margin-top: 0.4rem;
+  }
+
+  .card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 1.5rem 1.75rem;
+    width: 100%;
+    max-width: 480px;
+    margin-bottom: 1.25rem;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  }
+
+  .card-title {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #6a95c9;
+    margin-bottom: 0.3rem;
+  }
+
+  .card-title-ru {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    color: #9ab0d4;
+    margin-bottom: 1rem;
+  }
+
+  .hw-text {
+    font-size: 15px;
+    color: #5a5a5a;
+    line-height: 1.6;
+  }
+
+  .hw-text a {
+    color: #4a7ad9;
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .hw-text a:hover {
+    text-decoration: underline;
+  }
+
+  .links-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .link-item {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+    padding: 0.75rem 1rem;
+    border-radius: 14px;
+    background: #F0F7FF;
+    text-decoration: none;
+    color: #3a3a3a;
+    transition: background 0.18s, transform 0.15s;
+    border: 1.5px solid #d0e0f0;
+  }
+
+  .link-item:hover {
+    background: #d6e8ff;
+    transform: translateY(-1px);
+  }
+
+  .link-icon {
+    font-size: 22px;
+    width: 36px;
+    text-align: center;
+    flex-shrink: 0;
+  }
+
+  .link-text { flex: 1; }
+
+  .link-name {
+    font-size: 14px;
+    font-weight: 700;
+    color: #3a3a3a;
+    display: block;
+  }
+
+  .link-desc {
+    font-size: 12px;
+    color: #607090;
+    display: block;
+    margin-top: 1px;
+  }
+
+  .link-arrow {
+    font-size: 16px;
+    color: #4a7ad9;
+    font-weight: 700;
+  }
+
+  footer {
+    margin-top: 1rem;
+    font-size: 12px;
+    color: #98a8c9;
+    text-align: center;
+  }
+
+  .dict-note {
+    font-size: 13px;
+    color: #607090;
+    margin-top: 0.75rem;
+    padding: 0.6rem 0.9rem;
+    background: #eef5ff;
+    border-radius: 10px;
+    border-left: 3px solid #4a7ad9;
+    line-height: 1.5;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand">English with Altana</div>
+  <h1>Ksyusha <span class="emoji">🌟</span></h1>
+  <div class="subtitle">Your English learning page • Страница для учёбы</div>
+</header>
+
+<div class="card">
+  <div class="card-title">Homework</div>
+  <div class="card-title-ru">Домашнее задание</div>
+  <p class="hw-text">
+    You can always find your homework on <a href="https://progressme.ru/" target="_blank">Progressme</a> 🤓📝<br>
+    <span style="font-size:13px; color:#607090;">Домашнее задание всегда на Прогрессми!</span>
+  </p>
+</div>
+
+<div class="card">
+  <div class="card-title">Links</div>
+  <div class="card-title-ru">Ссылки</div>
+  <div class="links-list">
+
+    <a class="link-item" href="https://progressme.ru/" target="_blank">
+      <span class="link-icon">📅</span>
+      <span class="link-text">
+        <span class="link-name">Progressme</span>
+        <span class="link-desc">Schedule & homework • Расписание и домашка</span>
+      </span>
+      <span class="link-arrow">→</span>
+    </a>
+
+    <a class="link-item" href="https://online.flipbuilder.com/xtrvf/xncb/" target="_blank">
+      <span class="link-icon">📖</span>
+      <span class="link-text">
+        <span class="link-name">Student's Book</span>
+        <span class="link-desc">Textbook (online) • Учебник онлайн</span>
+      </span>
+      <span class="link-arrow">→</span>
+    </a>
+
+    <a class="link-item" href="https://online.flipbuilder.com/xtrvf/dzfm/" target="_blank">
+      <span class="link-icon">✏️</span>
+      <span class="link-text">
+        <span class="link-name">Workbook</span>
+        <span class="link-desc">Exercises (online) • Рабочая тетрадь онлайн</span>
+      </span>
+      <span class="link-arrow">→</span>
+    </a>
+
+    <a class="link-item" href="https://app.holst.so/invite/fd84791e-2a7f-4102-9ced-f26401af195e" target="_blank">
+      <span class="link-icon">🖊️</span>
+      <span class="link-text">
+        <span class="link-name">Whiteboard — Холст</span>
+        <span class="link-desc">Lesson board & audio • Доска и аудио</span>
+      </span>
+      <span class="link-arrow">→</span>
+    </a>
+
+  </div>
+
+  <div class="dict-note">
+    📚 <strong>Dictionary • Словарь</strong><br>
+    We use the dictionary inside Progressme 🤓<br>
+    <span style="font-size:12px;">Словарём пользуемся прямо в Прогрессми!</span>
+  </div>
+</div>
+
+<footer>English with Altana 🌸</footer>
+
+</body>
+</html>
